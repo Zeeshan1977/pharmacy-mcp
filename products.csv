@@ -1,0 +1,120 @@
+name,category,price_pkr,reorder_level,max_discount_pct,needs_prescription,is_controlled
+Panadol 500mg Tablets,pain_relief,45,30,10,0,0
+Panadol Extra Tablets,pain_relief,65,30,10,0,0
+Brufen 400mg Tablets,pain_relief,120,20,10,0,0
+Disprin Tablets,pain_relief,35,25,5,0,0
+Ponstan 500mg Capsules,pain_relief,180,15,10,0,0
+Voltral 50mg Tablets,pain_relief,210,15,10,0,0
+Tramal 50mg Capsules,pain_relief,340,10,5,1,0
+Diclofenac Gel 30g,pain_relief,285,10,10,0,0
+Augmentin 625mg Tablets,antibiotics,420,15,10,1,0
+Amoxil 500mg Capsules,antibiotics,180,20,10,1,0
+Ciproxin 500mg Tablets,antibiotics,260,15,10,1,0
+Flagyl 400mg Tablets,antibiotics,95,20,10,1,0
+Zimax 500mg Tablets,antibiotics,350,15,10,1,0
+Keflex 500mg Capsules,antibiotics,310,12,10,1,0
+Klaricid 500mg Tablets,antibiotics,480,10,10,1,0
+Septran DS Tablets,antibiotics,70,20,10,1,0
+Glucophage 500mg Tablets,diabetes,160,25,10,1,0
+Amaryl 2mg Tablets,diabetes,320,15,10,1,0
+Diamicron MR 60mg Tablets,diabetes,410,15,10,1,0
+Januvia 100mg Tablets,diabetes,1450,8,5,1,0
+Lantus Solostar Injection,diabetes,3200,5,5,1,0
+Insulin Novomix 30 Flexpen,diabetes,2850,5,5,1,0
+Accu-Chek Glucose Strips (50),diabetes,2200,10,10,0,0
+Concor 5mg Tablets,cardiac,280,15,10,1,0
+Norvasc 5mg Tablets,cardiac,210,20,10,1,0
+Lipitor 20mg Tablets,cardiac,450,15,10,1,0
+Plavix 75mg Tablets,cardiac,520,12,10,1,0
+Cardace 5mg Tablets,cardiac,240,15,10,1,0
+Aspirin Cardio 75mg Tablets,cardiac,60,30,10,0,0
+Lasix 40mg Tablets,cardiac,45,20,10,1,0
+Inderal 10mg Tablets,cardiac,85,20,10,1,0
+Nexium 20mg Capsules,digestive,320,20,10,1,0
+Risek 20mg Capsules,digestive,180,20,10,0,0
+Buscopan Tablets,digestive,150,20,10,0,0
+Motilium 10mg Tablets,digestive,165,20,10,0,0
+Eno Sachets,digestive,25,40,5,0,0
+Gaviscon Suspension 200ml,digestive,380,15,10,0,0
+Duphalac Syrup 200ml,digestive,290,15,10,0,0
+Imodium Capsules,digestive,195,20,10,0,0
+ORS Sachets,digestive,20,50,5,0,0
+Mucaine Gel 200ml,digestive,310,12,10,0,0
+Panadol Cold & Flu Tablets,cough_cold,55,30,10,0,0
+Tixylix Syrup 100ml,cough_cold,220,20,10,0,0
+Actifed Syrup 100ml,cough_cold,195,20,10,0,0
+Benadryl Syrup 100ml,cough_cold,210,20,10,0,0
+Mucosolvan Syrup 100ml,cough_cold,260,18,10,0,0
+Strepsils Lozenges,cough_cold,120,25,10,0,0
+Robitussin DM Syrup 100ml,cough_cold,240,18,10,0,0
+Vicks Vaporub 50ml,cough_cold,180,25,10,0,0
+Claritin 10mg Tablets,allergy,220,20,10,0,0
+Zyrtec 10mg Tablets,allergy,180,20,10,0,0
+Telfast 120mg Tablets,allergy,310,15,10,0,0
+Avil 25mg Tablets,allergy,40,25,5,0,0
+Flixonase Nasal Spray,allergy,650,10,10,0,0
+Rhinocort Aqua Nasal Spray,allergy,720,8,10,1,0
+Betnovate Cream 20g,skin_care,180,20,10,0,0
+Dermovate Cream 25g,skin_care,260,15,10,1,0
+Candid Cream 20g,skin_care,150,20,10,0,0
+Fucidin Cream 15g,skin_care,340,12,10,1,0
+Acnol Gel 20g,skin_care,290,15,10,0,0
+Eucerin Lotion 200ml,skin_care,1450,8,10,0,0
+QV Soap Free Wash 250ml,skin_care,980,10,10,0,0
+Daktarin Cream 30g,skin_care,310,12,10,0,0
+Surbex Z Tablets,vitamins,320,25,10,0,0
+Centrum Tablets,vitamins,950,15,10,0,0
+Calcium Sandoz Tablets,vitamins,280,20,10,0,0
+Vitamin D3 Injection,vitamins,350,15,10,0,0
+Neurobion Forte Tablets,vitamins,220,25,10,0,0
+Folic Acid 5mg Tablets,vitamins,45,30,10,0,0
+Evion 400 Capsules,vitamins,180,20,10,0,0
+Cal-C-Vita Effervescent Tablets,vitamins,310,18,10,0,0
+Zinc Sulphate Syrup 100ml,baby_care,150,20,10,0,0
+Gripe Water 120ml,baby_care,110,25,10,0,0
+Johnson's Baby Oil 200ml,baby_care,420,15,10,0,0
+Pampers Diapers (Pack of 20),baby_care,1250,12,10,0,0
+Baby Vaseline 100ml,baby_care,280,15,10,0,0
+Nestogen Infant Formula 400g,baby_care,1650,10,5,0,0
+Panadol Baby Drops 15ml,baby_care,160,20,10,0,0
+Cetaphil Baby Wash 230ml,baby_care,850,10,10,0,0
+Band-Aid Strips (Box of 40),first_aid,180,25,10,0,0
+Betadine Solution 100ml,first_aid,220,20,10,0,0
+Dettol Antiseptic 125ml,first_aid,260,20,10,0,0
+Gauze Roll,first_aid,60,30,5,0,0
+Cotton Wool 100g,first_aid,120,25,5,0,0
+Surgical Tape,first_aid,85,25,5,0,0
+Burnol Cream 20g,first_aid,150,20,10,0,0
+ORSaline Plus Sachets,first_aid,22,50,5,0,0
+Digital Thermometer,devices,450,15,10,0,0
+Blood Pressure Monitor (Omron),devices,4200,6,10,0,0
+Nebulizer Machine,devices,3800,5,10,0,0
+Glucometer Device,devices,2600,8,10,0,0
+Weighing Scale (Digital),devices,1800,8,10,0,0
+Pulse Oximeter,devices,1450,10,10,0,0
+Hot Water Bag,devices,320,15,10,0,0
+Steam Vaporizer,devices,2100,6,10,0,0
+Ventolin Inhaler,respiratory,320,20,10,1,0
+Seretide Inhaler 25/125,respiratory,1850,10,10,1,0
+Flixotide Inhaler 125,respiratory,1450,10,10,1,0
+Asthalin Nebulizer Solution,respiratory,280,15,10,1,0
+Montair 10mg Tablets,respiratory,210,18,10,1,0
+Theo-Asthalin Tablets,respiratory,95,20,10,1,0
+Deriphyllin Retard Tablets,respiratory,110,18,10,1,0
+Combivent Respimat Inhaler,respiratory,1650,8,10,1,0
+Duphaston 10mg Tablets,hormonal,420,12,10,1,0
+Yasmin Tablets,hormonal,850,10,5,1,0
+Thyronorm 50mcg Tablets,hormonal,180,20,10,1,0
+Primolut N Tablets,hormonal,260,15,10,1,0
+Clomid 50mg Tablets,hormonal,380,10,10,1,0
+Femara 2.5mg Tablets,hormonal,1250,8,10,1,0
+Microgynon Tablets,hormonal,320,15,5,1,0
+Depo-Provera Injection,hormonal,650,8,5,1,0
+Zoloft 50mg Tablets,mental_health,420,12,10,1,0
+Cipralex 10mg Tablets,mental_health,650,10,10,1,0
+Xanax 0.5mg Tablets,mental_health,280,10,5,1,1
+Valium 5mg Tablets,mental_health,220,10,5,1,1
+Lexotanil 3mg Tablets,mental_health,260,10,5,1,1
+Prozac 20mg Capsules,mental_health,480,12,10,1,0
+Tegretol 200mg Tablets,mental_health,310,12,10,1,0
+Lyrica 75mg Capsules,controlled,850,8,5,1,1

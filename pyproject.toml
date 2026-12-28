@@ -1,0 +1,20 @@
+[project]
+name = "pharmacy-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Zeeshan", email = "zseanabas@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]<2",
+    "streamlit>=1.66.1",
+]
+
+[project.scripts]
+pharmacy-mcp = "pharmacy_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
